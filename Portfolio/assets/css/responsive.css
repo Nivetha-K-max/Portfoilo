@@ -1,0 +1,12 @@
+@media (max-width: 768px) {
+    nav .nav {
+        display: none;
+    }
+    /* Add hamburger menu logic if needed */
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.9rem;
+    }
+}
